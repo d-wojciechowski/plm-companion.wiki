@@ -6,3 +6,4 @@
    * [Command Execution](https://github.com/d-wojciechowski/plm-companion/wiki/Command-Execution)
    * [Log Viewer](https://github.com/d-wojciechowski/plm-companion/wiki/Log-Viewer)
    * [Website Availability Scanning](https://github.com/d-wojciechowski/plm-companion/wiki/Website-Availability-Scanning)
+1. [FAQ](https://github.com/d-wojciechowski/plm-companion/wiki/FAQ)
