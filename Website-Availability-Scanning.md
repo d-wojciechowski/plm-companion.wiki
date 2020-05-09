@@ -1,5 +1,5 @@
 ## Prerequisites 
-1.  In the configuration, protocol, hostname, port are fulfilled. Windchill relative, login and password are optional.
+1.  In the configuration, protocol, hostname, port are fulfilled. Windchill relative, login, and password are optional.
 1.  The hostname is valid and known to the system where IDE is running.
 
 ## Interaction

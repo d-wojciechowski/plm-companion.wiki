@@ -4,7 +4,7 @@ Server addon is a native application written in GoLang. It is directly compiled 
 
 ## Supported systems
 
-Currently, we are supporting following systems:
+Currently, we are supporting the following systems:
 1. Windows x64
 1. Linux x64
 1. Linux x86
@@ -20,8 +20,8 @@ If you are familiar with GoLang, you can compile it on your own, clone [Reposito
 
 ## How To run
 
-It is standard executable file, which is running like any other application. You can run it in the background. Or configure it to run as a autostart.
+It is a standard executable file, which is running like any other application. You can run it in the background. Or configure it to run as a autostart.
 
 ### Important!
 
-App is run with PATH which is available in command line you are using.
+The app is run with PATH which is available in the command line you are using.
