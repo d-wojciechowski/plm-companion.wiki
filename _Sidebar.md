@@ -7,5 +7,6 @@
    * [Log Viewer](https://github.com/d-wojciechowski/plm-companion/wiki/Log-Viewer)
    * [Load From File](https://github.com/d-wojciechowski/plm-companion/wiki/Load-From-File)
    * [Simple Access Actions](https://github.com/d-wojciechowski/plm-companion/wiki/Simple-access-actions)
+   * [Run Configuration](https://github.com/d-wojciechowski/plm-companion/wiki/Run-Configuration)
    * [Website Availability Scanning](https://github.com/d-wojciechowski/plm-companion/wiki/Website-Availability-Scanning)
-1. [FAQ](https://github.com/d-wojciechowski/plm-companion/wiki/FAQ)
+2. [FAQ](https://github.com/d-wojciechowski/plm-companion/wiki/FAQ)
