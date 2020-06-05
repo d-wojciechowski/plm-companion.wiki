@@ -13,8 +13,8 @@ Currently, we are supporting the following systems:
 ## How to get it
 
 There are two options to get compiled files to easily run addon:
-1. GitHub package page on addon repository : [Link](https://github.com/d-wojciechowski/plm-companion-addon/packages)
-2. My personal server, where you can find all necessary files: [Link](https://dwojciechowski.pl/explore/plmCompanion/)
+1. GitHub package page on addon repository : [Link](https://github.com/d-wojciechowski/plm-companion-addon/releases)
+2. My personal server, where you can find all necessary files: [Link](https://dwojciechowski.com/explore/plmCompanion/LATEST/addon)
 
 If you are familiar with GoLang, you can compile it on your own, clone [Repository](https://github.com/d-wojciechowski/plm-companion-addon), and run make file to compile it in one command.
 
